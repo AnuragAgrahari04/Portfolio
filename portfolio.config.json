@@ -1,0 +1,413 @@
+{
+  "identity": {
+    "name": "Anurag Agrahari",
+    "barTitle": "ANURAG AGRAHARI",
+    "terminalUser": "anurag",
+    "domain": "anurag.dev",
+    "tagline": "ml systems, llm pipelines, ai apps.",
+    "github": "AnuragAgrahari04",
+    "storagePrefix": "anurag-portfolio"
+  },
+  "about": {
+    "bio": "ML & AI Engineer with 2 years of hands-on experience building LLM pipelines, RAG agents, computer vision models, and full-stack intelligent systems. Recognized by Amazon for outstanding performance in their Machine Learning Summer School.",
+    "extra": "Varanasi · B.Tech CSE (AI) @ IET Lucknow · 8.68 CGPA"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:anurag.042004@gmail.com"
+    },
+    {
+      "label": "Resume",
+      "url": "/resume.pdf"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/AnuragAgrahari04"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/anurag-agrahari-a3b6552a6"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/anurag_agrahari_04"
+    },
+    {
+      "label": "CodeChef",
+      "url": "https://www.codechef.com/users/ideal_apple_04"
+    },
+    {
+      "label": "LeetCode",
+      "url": "https://leetcode.com/u/Agrahari_04/"
+    },
+    {
+      "label": "Codeforces",
+      "url": "https://codeforces.com/profile/anurag042004"
+    }
+  ],
+  "work": [
+    {
+      "when": "May 2026 – Jun 2026",
+      "title": "LLM Post Training Intern",
+      "org": "Ethara.ai",
+      "where": "Remote",
+      "desc": "Wrote prompts and full conversational exchanges for LLM training data across self-generated and topic-based workflows supporting human-aligned fine-tuning. Reviewed AI-generated responses and rewrote flawed answers to improve accuracy, clarity, and alignment across spreadsheet-based batch data pipelines.",
+      "url": "https://www.ethara.ai"
+    },
+    {
+      "when": "Jun 2025 – Aug 2025",
+      "title": "Simulator Design Intern",
+      "org": "Action TESA (Balaji Action Buildwell)",
+      "where": "Uttarakhand",
+      "desc": "Built a real-time mechatronic simulation system replicating pneumatic crane operations using Python, embedded firmware, and Unity with a VR digital twin. Applied ML for signal calibration and predictive control, reducing physical machinery dependence by 45% and improving training efficiency by 30%.",
+      "url": "https://www.actiontesa.com"
+    },
+    {
+      "when": "Aug 2024 – May 2025",
+      "title": "ML Intern",
+      "org": "RedLinear Robotics",
+      "where": "Lucknow",
+      "desc": "Integrated ML models with Robot Operating System (ROS) to enhance perception and navigation of autonomous mobile robots (AMRs). Leveraged Autodesk Fusion to bridge software algorithms with physical hardware, containerized ML services with Docker, and presented architectures to stakeholders.",
+      "url": "https://www.redlinear.com/"
+    }
+  ],
+  "education": [
+    {
+      "when": "Oct 2023 – Aug 2027",
+      "degree": "B.Tech in Computer Science & Engineering (AI)",
+      "institution": "Institute of Engineering and Technology",
+      "where": "Lucknow, UP",
+      "grade": "CGPA: 8.68 / 10",
+      "highlights": [
+        "Specialization in Artificial Intelligence & Machine Learning",
+        "Recognized by Amazon for outstanding performance in ML Summer School",
+        "Demonstrated live AI & Computer Vision projects at college tech club"
+      ]
+    },
+    {
+      "when": "Grad. Jul 2022",
+      "degree": "CBSE Class XII (PCM) & Class X",
+      "institution": "Sant Atulanand Convent School",
+      "where": "Varanasi, UP",
+      "grade": "Class X: 95.4% · Class XII: 93.0%",
+      "highlights": []
+    }
+  ],
+  "awards": [
+    {
+      "title": "ML Summer School",
+      "issuer": "Amazon",
+      "category": "Machine Learning",
+      "when": "2024",
+      "desc": "Selected and recognized by Amazon for outstanding performance in their competitive Machine Learning Summer School covering Deep Learning, GenAI & LLMs, RL, and Causal Inference.",
+      "url": "https://drive.google.com/file/d/1TW9qMNhK_ilFw3-_-ni_sT2XRFrZPcf_/view?usp=drive_link"
+    },
+    {
+      "title": "2nd Rank — Inovanza Hackathon",
+      "issuer": "BIET Jhansi",
+      "category": "Hackathon",
+      "when": "2025",
+      "desc": "Secured 2nd place competing against multi-college teams with an AI-powered software solution."
+    },
+    {
+      "title": "3-Star Rating on CodeChef",
+      "issuer": "CodeChef",
+      "category": "Competitive Programming",
+      "when": "Active",
+      "desc": "Achieved a 3-star rating on CodeChef alongside active problem-solving on LeetCode and Codeforces.",
+      "url": "https://www.codechef.com/users/ideal_apple_04"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Generative AI Essentials",
+      "issuer": "TCS iON (MPIT–CoE × TCS Foundation)",
+      "category": "Generative AI",
+      "when": "Jul 2026",
+      "desc": "Completed Generative AI Essentials under the 'AI for All' program offered by MPIT–CoE in partnership with TCS Foundation.",
+      "url": "https://drive.google.com/file/d/1-vmBEzRjGpkfxK6k2BYSpUd4dHcTzkPv/view?usp=drive_link"
+    },
+    {
+      "title": "Data Analytics Job Simulation",
+      "issuer": "Deloitte (Forage)",
+      "category": "Data Analytics",
+      "when": "Mar 2026",
+      "desc": "Completed practical simulation tasks in data analysis and forensic technology.",
+      "url": "https://drive.google.com/file/d/1LVn3rj8Fwyel8SAGlr__OLdh0qHtAbnv/view?usp=drive_link"
+    },
+    {
+      "title": "Fundamentals of Agents",
+      "issuer": "Hugging Face",
+      "category": "Generative AI",
+      "when": "Mar 2026",
+      "desc": "Completed Unit 1 of the Hugging Face Agents Course covering autonomous AI agents, tool use, and orchestration frameworks.",
+      "url": "https://drive.google.com/file/d/1wu-6YgWFuMvSLwel064GQvZuSYx6zfz5/view?usp=drive_link"
+    },
+    {
+      "title": "Supervised ML: Regression & Classification",
+      "issuer": "DeepLearning.AI × Stanford",
+      "category": "Machine Learning",
+      "when": "Jun 2025",
+      "desc": "Completed Andrew Ng's foundational supervised machine learning specialization covering regression, classification, and gradient descent.",
+      "url": "https://drive.google.com/file/d/1hQxSblpl3WhOVTcHbcRokiQvpBuAN2aP/view?usp=drive_link"
+    },
+    {
+      "title": "ML Pipelines with Azure ML Studio",
+      "issuer": "Microsoft × Coursera",
+      "category": "MLOps",
+      "when": "Jun 2025",
+      "desc": "Hands-on project building end-to-end training, evaluation, and deployment ML pipelines in Microsoft Azure ML Studio.",
+      "url": "https://drive.google.com/file/d/1zGLKY5Lb3hlNRKabu17XrGm6aAA7pAnz/view?usp=drive_link"
+    },
+    {
+      "title": "Java (Basic)",
+      "issuer": "HackerRank",
+      "category": "Programming",
+      "when": "Jun 2025",
+      "desc": "Passed HackerRank skill certification demonstrating core Java programming and problem-solving proficiency.",
+      "url": "https://drive.google.com/file/d/1vS5EZ6lQtUvgWOpjVjErLaLkcEG5Tmp5/view?usp=drive_link"
+    },
+    {
+      "title": "Nestlé E-learning: Resilience",
+      "issuer": "Nestlé",
+      "category": "Professional",
+      "when": "2025",
+      "desc": "Completed Nestlé Nesternship professional resilience module under the Nestlé needs YOUth initiative.",
+      "url": "https://drive.google.com/file/d/1ls8e6nrjrtIQbe8iLHbms_KGzKz8gBYe/view?usp=drive_link"
+    },
+    {
+      "title": "Amazon ML Summer School 2024",
+      "issuer": "Amazon",
+      "category": "Machine Learning",
+      "when": "Aug 2024",
+      "desc": "Intensive ML program covering Supervised Learning, Deep Neural Networks, Generative AI & LLMs, Reinforcement Learning, and Causal Inference.",
+      "url": "https://drive.google.com/file/d/1TW9qMNhK_ilFw3-_-ni_sT2XRFrZPcf_/view?usp=drive_link"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Medicate",
+      "tag": "Healthcare AI · Django / ML",
+      "desc": "Full-stack AI Healthcare Platform achieving 97% disease prediction accuracy across 42 diseases from 132 symptoms with live telehealth.",
+      "long": "Developed and deployed a full-stack AI Healthcare Platform using Django 4.2 and scikit-learn, achieving 97% disease prediction accuracy across 42 diseases from 132 symptoms. Built end-to-end doctor appointment booking with OTP email verification, admin approval workflows, real-time WebSocket chat, and video consultations via Agora SDK. Integrated a Gemini-powered AI Medical Assistant and live doctor discovery via OpenStreetMap. Deployed on Render with PostgreSQL, Redis, and Daphne ASGI server with automatic migrations.",
+      "githubRepo": "AnuragAgrahari04/MediCate",
+      "shots": [
+        { "file": "shots/medicate-1.png", "label": "landing-hero.png" },
+        { "file": "shots/medicate-2.png", "label": "symptom-predictor.png" },
+        { "file": "shots/medicate-3.png", "label": "ai-diagnosis.png" },
+        { "file": "shots/medicate-4.png", "label": "doctor-discovery.png" },
+        { "file": "shots/medicate-5.png", "label": "appointment-booking.png" },
+        { "file": "shots/medicate-6.png", "label": "live-telehealth.png" },
+        { "file": "shots/medicate-7.png", "label": "medical-assistant.png" }
+      ],
+      "stack": [
+        "Python",
+        "Django",
+        "Scikit-learn",
+        "React",
+        "PostgreSQL",
+        "Redis",
+        "Gemini API",
+        "Agora SDK"
+      ],
+      "url": "https://medicate-moa4.onrender.com/"
+    },
+    {
+      "name": "Gov-Complaint-Box",
+      "tag": "Full-Stack AI · LangChain / LLaMA3",
+      "desc": "Multimodal AI government grievance portal supporting text, image, and voice intake with automated urgency routing and geo-heatmaps.",
+      "long": "Engineered a full-stack AI-powered government grievance management system enabling citizens to submit complaints via text, image, or voice. Automated classification using LLaMA3 (Groq) and LangChain detects urgency and routes complaints to the correct department without manual triage. Integrated Salesforce BLIP for image captioning, Groq Whisper for voice transcription, and Sentence Transformers for duplicate detection, paired with a React admin portal featuring analytics, geo-heatmaps, and real-time notifications (Vercel frontend + Render backend).",
+      "githubRepo": "AnuragAgrahari04/Gov-Complaint-Box",
+      "shots": [
+        { "file": "shots/gov-1.png", "label": "login-portal.png" },
+        { "file": "shots/gov-2.png", "label": "multimodal-intake.png" },
+        { "file": "shots/gov-3.png", "label": "admin-analytics.png" }
+      ],
+      "stack": [
+        "Python",
+        "React",
+        "LangChain",
+        "Groq",
+        "BLIP",
+        "Whisper",
+        "Docker"
+      ],
+      "url": "https://gov-complaint-box-04.vercel.app/login",
+      "links": [
+        {
+          "label": "Backend API",
+          "url": "https://gov-complaint-box.onrender.com/"
+        }
+      ]
+    },
+    {
+      "name": "Complete-GenAI-Course",
+      "tag": "GenAI Curriculum · 20 Modules",
+      "desc": "Comprehensive 20-module Generative AI & Deep Learning repository spanning Python, RNN/LSTM, Transformers, LangChain, Groq & RAG apps.",
+      "long": "A structured 20-module hands-on curriculum (98.2% Jupyter Notebook, 1.8% Python) covering everything from Python, Flask, Streamlit, and ML/DL for NLP prerequisites through Simple RNN, LSTM, GRU, Bidirectional RNN, Encoder-Decoder, Attention Mechanism, and Transformers — culminating in LangChain LCEL workflows, Groq + Ollama hybrid chatbots, Document RAG Q&A, Chat with SQL DB, Text Summarization, and MathsGPT.",
+      "githubRepo": "AnuragAgrahari04/Gen",
+      "shots": [
+        {
+          "file": "shots/gen-poster.png",
+          "video": "shots/gen-tour.mp4",
+          "kind": "film",
+          "duration": 10,
+          "label": "gen-curriculum-walkthrough.mp4",
+          "alt": "Complete Generative AI Course animated walkthrough"
+        },
+        {
+          "file": "shots/gen-curriculum.svg",
+          "label": "curriculum-architecture.svg",
+          "alt": "20-module Generative AI curriculum diagram"
+        },
+        {
+          "file": "shots/gen-repo.png",
+          "label": "github-repository-tree.png",
+          "alt": "AnuragAgrahari04/Gen GitHub repository directory tree"
+        }
+      ],
+      "stack": [
+        "Python",
+        "Jupyter",
+        "PyTorch",
+        "LangChain",
+        "Transformers",
+        "Groq",
+        "Ollama",
+        "FAISS"
+      ],
+      "url": "https://github.com/AnuragAgrahari04/Gen"
+    },
+    {
+      "name": "PlantMD-Pro",
+      "tag": "Computer Vision · EfficientNetV2",
+      "desc": "Real-time plant disease classifier using EfficientNetV2-S across 38 classes (~95% Top-1 accuracy) with <100ms inference & treatment plans.",
+      "long": "An AI-powered plant disease detection system powered by EfficientNetV2-S trained with transfer learning across 38 disease classes on the PlantVillage dataset. Upload a leaf image to get instant diagnosis under 100ms with confidence score, severity rating, Grad-CAM heatmap visualization, and crop-specific treatment & prevention plans.",
+      "githubRepo": "AnuragAgrahari04/PlantMD-Pro",
+      "shots": [
+        { "file": "shots/plantmd-1.png", "label": "plantmd-diagnosis.png" }
+      ],
+      "stack": [
+        "Python",
+        "TensorFlow",
+        "Streamlit",
+        "NumPy",
+        "Pandas"
+      ],
+      "url": "https://plantmd-pro-042004.streamlit.app/"
+    },
+    {
+      "name": "Smart-Ticket-Classifier",
+      "tag": "MLOps / NLP · Vector KB",
+      "desc": "Real-time support ticket classifier with severity routing, KB retrieval, and vector-based content gap detection.",
+      "long": "A real-time support ticket classification system with vector-based content gap analysis. Automatically predicts ticket severity and assigned team, surfaces relevant Knowledge Base articles, and flags unanswered queries as KB gaps alongside live analytics and configurable severity filters.",
+      "githubRepo": "AnuragAgrahari04/Ticket-Classifier",
+      "shots": [
+        { "file": "shots/ticket-dashboard.png", "label": "ticket-simulator.png" },
+        { "file": "shots/ticket-priority.png", "label": "severity-routing.png" },
+        { "file": "shots/ticket-content.png", "label": "content-gap-analysis.png" },
+        { "file": "shots/ticket-soln.png", "label": "kb-recommendations.png" }
+      ],
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "LangChain",
+        "Streamlit",
+        "Pandas",
+        "NumPy"
+      ],
+      "url": "https://ticket-classifier-04.streamlit.app/"
+    },
+    {
+      "name": "Movie-Recommender",
+      "tag": "NLP / RecSys · TF-IDF",
+      "desc": "Content-based movie recommendation engine on the TMDB dataset using TF-IDF & cosine similarity (+40% user retention).",
+      "long": "A scalable content-based movie recommendation engine built on the TMDB dataset. Similarity scoring runs across genres, cast, crew, keywords, and overview text using TF-IDF vectorization and cosine similarity — boosting recommendation relevance and user retention by 40%.",
+      "githubRepo": "AnuragAgrahari04/Movie-Recommendation-System",
+      "more": true,
+      "shots": [
+        { "file": "shots/movie-1.png", "label": "movie-recommendations.png" }
+      ],
+      "stack": [
+        "Python",
+        "Scikit-learn",
+        "Streamlit",
+        "Pandas",
+        "NumPy"
+      ],
+      "url": "https://movie-recommendation-system-2004.streamlit.app/"
+    },
+    {
+      "name": "Air-Canvas",
+      "tag": "Computer Vision · OpenCV",
+      "desc": "Hands-free virtual drawing board tracking fingertip contours in real time via a standard webcam — zero extra hardware required.",
+      "long": "A hands-free virtual drawing board built with OpenCV using HSV color masking and contour centroid detection to locate the fingertip frame-by-frame. Hand movement maps directly to virtual canvas strokes in real time, demonstrated live in college tech club sessions.",
+      "githubRepo": "AnuragAgrahari04/Air_Canvas",
+      "more": true,
+      "shots": [
+        { "file": "shots/air-canvas.svg", "label": "opencv-pipeline.svg" }
+      ],
+      "stack": [
+        "Python",
+        "OpenCV",
+        "NumPy"
+      ],
+      "url": "https://github.com/AnuragAgrahari04/Air_Canvas"
+    }
+  ],
+  "talks": [],
+  "wallRepos": [
+    [
+      "AnuragAgrahari04/MediCate",
+      2
+    ],
+    [
+      "AnuragAgrahari04/Gov-Complaint-Box",
+      2
+    ],
+    [
+      "AnuragAgrahari04/PlantMD-Pro",
+      2
+    ],
+    [
+      "AnuragAgrahari04/Ticket-Classifier",
+      2
+    ],
+    [
+      "AnuragAgrahari04/DocuMind-RAG",
+      2
+    ]
+  ],
+  "aiStack": [
+    { "name": "PyTorch", "repos": 6 },
+    { "name": "TensorFlow", "repos": 4 },
+    { "name": "Scikit-learn", "repos": 8 },
+    { "name": "LangChain", "repos": 5 },
+    { "name": "LangGraph", "repos": 3 },
+    { "name": "LlamaIndex", "repos": 2 },
+    { "name": "Hugging Face", "repos": 5 },
+    { "name": "OpenCV", "repos": 4 },
+    { "name": "ChromaDB", "repos": 3 },
+    { "name": "FAISS", "repos": 3 },
+    { "name": "Groq", "repos": 3 },
+    { "name": "Gemini API", "repos": 3 },
+    { "name": "CrewAI", "repos": 2 },
+    { "name": "MLflow", "repos": 2 },
+    { "name": "Weights & Biases", "repos": 2 }
+  ],
+  "siteStack": [
+    {
+      "name": "Vanilla JS",
+      "via": "zero-build ES modules"
+    },
+    {
+      "name": "Canvas 2D",
+      "via": "code wall + contribution ink"
+    },
+    {
+      "name": "Render",
+      "via": "static site ready"
+    }
+  ]
+}

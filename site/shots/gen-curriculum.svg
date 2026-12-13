@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b0b0a"/>
+      <stop offset="100%" stop-color="#141412"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="12" fill="url(#bg)"/>
+  <rect x="1" y="1" width="958" height="538" rx="11" fill="none" stroke="#2c2a24" stroke-width="2"/>
+  <rect width="960" height="40" rx="12" fill="#171613"/>
+  <circle cx="24" cy="20" r="5" fill="#ff5f56"/>
+  <circle cx="42" cy="20" r="5" fill="#ffbd2e"/>
+  <circle cx="60" cy="20" r="5" fill="#27c93f"/>
+  <text x="480" y="24" text-anchor="middle" fill="#a09b8c" font-family="monospace" font-size="13">github.com/AnuragAgrahari04/Gen — Complete Generative AI Course (20 Modules)</text>
+
+  <text x="34" y="76" fill="#7fd1a0" font-family="monospace" font-size="15">$ tree -L 1 Gen/  # 98.2% Jupyter Notebook · 1.8% Python</text>
+  <text x="34" y="100" fill="#7a766a" font-family="monospace" font-size="12">End-to-end curriculum from Python &amp; Neural Networks to Transformers, LangChain, Groq &amp; Production RAG Apps</text>
+
+  <!-- Phase 1 -->
+  <rect x="34" y="122" width="434" height="178" rx="8" fill="#121210" stroke="#2f3b31"/>
+  <text x="50" y="148" fill="#7fd1a0" font-family="monospace" font-size="13" font-weight="bold">01–03 · FOUNDATIONS &amp; PREREQUISITES</text>
+  <text x="50" y="176" fill="#ebe6db" font-family="monospace" font-size="12">01. Python / Complete Python (16 sub-modules, Flask, Streamlit)</text>
+  <text x="50" y="198" fill="#ebe6db" font-family="monospace" font-size="12">02. Machine Learning for NLP Prerequisites</text>
+  <text x="50" y="220" fill="#ebe6db" font-family="monospace" font-size="12">03. Deep Learning for NLP (Prerequisites)</text>
+  <rect x="50" y="246" width="120" height="24" rx="4" fill="#1c2920"/>
+  <text x="110" y="262" text-anchor="middle" fill="#7fd1a0" font-family="monospace" font-size="11">Python · NLP</text>
+  <rect x="180" y="246" width="130" height="24" rx="4" fill="#1c2920"/>
+  <text x="245" y="262" text-anchor="middle" fill="#7fd1a0" font-family="monospace" font-size="11">Flask · Streamlit</text>
+
+  <!-- Phase 2 -->
+  <rect x="492" y="122" width="434" height="178" rx="8" fill="#121210" stroke="#3c3322"/>
+  <text x="508" y="148" fill="#e6c37a" font-family="monospace" font-size="13" font-weight="bold">04–12 · SEQUENCE MODELS &amp; TRANSFORMERS</text>
+  <text x="508" y="176" fill="#ebe6db" font-family="monospace" font-size="12">04–06. Simple RNN · ANN · End-to-End Deep Learning</text>
+  <text x="508" y="198" fill="#ebe6db" font-family="monospace" font-size="12">07–09. LSTM RNN · GRU · Bidirectional RNN</text>
+  <text x="508" y="220" fill="#ebe6db" font-family="monospace" font-size="12">10–12. Encoder-Decoder · Attention Mechanism · Transformers</text>
+  <rect x="508" y="246" width="130" height="24" rx="4" fill="#2a2417"/>
+  <text x="573" y="262" text-anchor="middle" fill="#e6c37a" font-family="monospace" font-size="11">RNN · LSTM · GRU</text>
+  <rect x="648" y="246" width="130" height="24" rx="4" fill="#2a2417"/>
+  <text x="713" y="262" text-anchor="middle" fill="#e6c37a" font-family="monospace" font-size="11">Self-Attention</text>
+
+  <!-- Phase 3 -->
+  <rect x="34" y="318" width="434" height="186" rx="8" fill="#121210" stroke="#243842"/>
+  <text x="50" y="344" fill="#8fd0ee" font-family="monospace" font-size="13" font-weight="bold">13–17 · LLMs, LANGCHAIN &amp; RAG PIPELINES</text>
+  <text x="50" y="372" fill="#ebe6db" font-family="monospace" font-size="12">13. Introduction to Generative AI &amp; LLM Models</text>
+  <text x="50" y="394" fill="#ebe6db" font-family="monospace" font-size="12">14–15. LangChain &amp; Updated LCEL Workflows</text>
+  <text x="50" y="416" fill="#ebe6db" font-family="monospace" font-size="12">16. GROQ + OLLAMA Hybrid Chatbot</text>
+  <text x="50" y="438" fill="#ebe6db" font-family="monospace" font-size="12">17. RAG Document Q&amp;A Pipeline</text>
+  <rect x="50" y="462" width="130" height="24" rx="4" fill="#172730"/>
+  <text x="115" y="478" text-anchor="middle" fill="#8fd0ee" font-family="monospace" font-size="11">LangChain · RAG</text>
+  <rect x="190" y="462" width="130" height="24" rx="4" fill="#172730"/>
+  <text x="255" y="478" text-anchor="middle" fill="#8fd0ee" font-family="monospace" font-size="11">Groq · Ollama</text>
+
+  <!-- Phase 4 -->
+  <rect x="492" y="318" width="434" height="186" rx="8" fill="#121210" stroke="#392842"/>
+  <text x="508" y="344" fill="#c9a0e8" font-family="monospace" font-size="13" font-weight="bold">18–20 · APPLIED GENAI MINI-PROJECTS</text>
+  <text x="508" y="372" fill="#ebe6db" font-family="monospace" font-size="12">18. Gen AI Project — Chat with SQL DB (6-Chat SQL)</text>
+  <text x="508" y="394" fill="#ebe6db" font-family="monospace" font-size="12">19. Text Summarization using LangChain (7-Text...)</text>
+  <text x="508" y="416" fill="#ebe6db" font-family="monospace" font-size="12">20. Text to Math Solver (8-MathsGPT)</text>
+  <text x="508" y="438" fill="#7a766a" font-family="monospace" font-size="12">+ End-to-End Notebooks, Prompts &amp; Evaluators</text>
+  <rect x="508" y="462" width="120" height="24" rx="4" fill="#271c30"/>
+  <text x="568" y="478" text-anchor="middle" fill="#c9a0e8" font-family="monospace" font-size="11">SQL Agent</text>
+  <rect x="638" y="462" width="120" height="24" rx="4" fill="#271c30"/>
+  <text x="698" y="478" text-anchor="middle" fill="#c9a0e8" font-family="monospace" font-size="11">MathsGPT</text>
+</svg>

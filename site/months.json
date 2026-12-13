@@ -1,0 +1,129 @@
+{
+ "from": "2026-01-01",
+ "to": "2026-12-13",
+ "fetchedAt": "2026-12-13T18:10:47.056Z",
+ "scope": "Public repository activity per month",
+ "months": [
+  {
+   "month": "2026-01",
+   "top": [
+    {
+     "repo": "Ticket-Classifier",
+     "owner": "AnuragAgrahari04",
+     "commits": 5
+    }
+   ]
+  },
+  {
+   "month": "2026-02",
+   "top": [
+    {
+     "repo": "Gen",
+     "owner": "AnuragAgrahari04",
+     "commits": 383
+    }
+   ]
+  },
+  {
+   "month": "2026-03",
+   "top": [
+    {
+     "repo": "Machine-Learning-Complete",
+     "owner": "AnuragAgrahari04",
+     "commits": 16
+    },
+    {
+     "repo": "blahblahblah",
+     "owner": "AnuragAgrahari04",
+     "commits": 3
+    },
+    {
+     "repo": "Gov-Complaint-Box",
+     "owner": "AnuragAgrahari04",
+     "commits": 3
+    },
+    {
+     "repo": "Internshala-3",
+     "owner": "AnuragAgrahari04",
+     "commits": 3
+    },
+    {
+     "repo": "PlantMD-Pro",
+     "owner": "AnuragAgrahari04",
+     "commits": 3
+    }
+   ]
+  },
+  {
+   "month": "2026-04",
+   "top": [
+    {
+     "repo": "Grid07",
+     "owner": "AnuragAgrahari04",
+     "commits": 3
+    },
+    {
+     "repo": "market_analysis",
+     "owner": "AnuragAgrahari04",
+     "commits": 3
+    }
+   ]
+  },
+  {
+   "month": "2026-05",
+   "top": []
+  },
+  {
+   "month": "2026-06",
+   "top": []
+  },
+  {
+   "month": "2026-07",
+   "top": []
+  },
+  {
+   "month": "2026-08",
+   "top": [
+    {
+     "repo": "team-task-manager",
+     "owner": "AnuragAgrahari04",
+     "commits": 3
+    }
+   ]
+  },
+  {
+   "month": "2026-09",
+   "top": [
+    {
+     "repo": "Portfolio",
+     "owner": "AnuragAgrahari04",
+     "commits": 90
+    }
+   ]
+  },
+  {
+   "month": "2026-10",
+   "top": []
+  },
+  {
+   "month": "2026-11",
+   "top": [
+    {
+     "repo": "MediCate",
+     "owner": "AnuragAgrahari04",
+     "commits": 3
+    }
+   ]
+  },
+  {
+   "month": "2026-12",
+   "top": [
+    {
+     "repo": "AnuragAgrahari04",
+     "owner": "AnuragAgrahari04",
+     "commits": 51
+    }
+   ]
+  }
+ ]
+}
